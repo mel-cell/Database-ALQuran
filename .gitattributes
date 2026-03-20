@@ -1,7 +1,8 @@
-# Treat SQLite database as binary
+# Mark SQLite database as binary to avoid corruption during git operations
 *.db binary
 
-# Ensure README and source code use LF
-*.py text eol=lf
-*.md text eol=lf
-*.json text eol=lf
+# Mark CSV and JSON as text for diffs
+*.csv text
+*.json text
+*.py text
+*.md text
