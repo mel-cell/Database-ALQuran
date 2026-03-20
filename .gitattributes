@@ -1,0 +1,7 @@
+# Treat SQLite database as binary
+*.db binary
+
+# Ensure README and source code use LF
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
